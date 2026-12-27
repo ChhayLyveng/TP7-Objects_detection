@@ -1,0 +1,44 @@
+DATASET INFORMATION
+
+Name       : ANIMAL Detection, version 3 (2023-10-26)
+Author     : Amrita (Roboflow Universe)
+Task       : Object detection
+Format     : YOLOv11
+License    : CC BY 4.0
+Source     : https://universe.roboflow.com/amrita-l603u/animal-detection-lxcbx/dataset/3
+
+SIZE
+Project images            : 9,302
+Version 3 (with augmented): 14,922 images
+Labelled objects          : 28,751
+
+PREPROCESSING AND AUGMENTATION (done by Roboflow)
+Auto-orient : applied
+Resize      : stretched to 640x640
+Outputs per training example : 2
+Augmentation: bounding box brightness between -25% and +25%
+
+ORIGINAL SPLIT (as downloaded)
+Split    Images          Objects
+Train    11,923 (80%)    21,814
+Valid       999 (7%)      1,607
+Test      2,000 (13%)     5,330
+Total    14,922          28,751
+
+OBJECTS PER CLASS (original split)
+Class       Train    Valid    Test    Total
+Human         878        0     187    1,065
+bear           14        0       0       14
+bird        2,742      386     179    3,307
+cow         9,750      670   4,301   14,721
+deer          230        0       0      230
+dog           718      119      77      914
+elephant    5,058      234     375    5,667
+horse         276        0      51      327
+sheep       1,462      133      38    1,633
+zebra         686       65     122      873
+
+OUR CHANGE
+Some classes had no validation or test objects, so we re-split the data
+about 70% train / 15% valid / 15% test inside one folder per class.
+Copies of the same photo stay together in one split.
